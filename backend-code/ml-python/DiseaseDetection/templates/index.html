@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Plant Disease Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>🌿 Plant Disease Detection</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <select name="crop_name" required>
+            <option value="">Select Crop</option>
+            <option value="grapevine">Grapevine</option>
+            <option value="corn">Corn</option>
+        </select>
+
+        <input type="file" name="leaf_image" required>
+        <button type="submit">Detect</button>
+    </form>
+
+    {% if prediction %}
+    <div class="result">
+        <img src="{{ prediction.image }}" width="200">
+        <h3>Disease: {{ prediction.disease }}</h3>
+        <p>Accuracy: {{ prediction.accuracy }}%</p>
+        <p>{{ prediction.explanation }}</p>
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>

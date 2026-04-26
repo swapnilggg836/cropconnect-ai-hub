@@ -1,0 +1,51 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+backend-code/ml-python/venv/
+
+# Environment files (contain secrets!)
+.env
+backend-code/.env
+backend-code/ml-python/.env
+.env.local
+.env.*.local
+
+# Large ML datasets (too big for GitHub)
+backend-code/ml-python/DiseaseDetection/dataset/
+backend-code/ml-python/DiseaseDetection/models/*.keras
+backend-code/ml-python/DiseaseDetection/models/*.h5
+backend-code/ml-python/DiseaseDetection/models/*.pth
+
+# Uploads
+backend-code/uploads/
+
+# OS files
+Thumbs.db
+node_modules
